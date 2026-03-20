@@ -28,3 +28,7 @@ group :development, :test do
 end
 
 
+
+gem "rspec", "~> 3.13"
+
+gem "rspec-rails", "~> 8.0"
