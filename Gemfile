@@ -15,7 +15,6 @@ gem "sidekiq", "~> 8.1"
 gem "redis", "~> 5.4"
 gem "mail", "~> 2.9"
 gem "ruby-openai", "~> 8.3"
-gem "dotenv-rails", "~> 3.2"
 # gem "rack-cors"
 # gem "jbuilder"
 # gem "bcrypt", "~> 3.1.7"
@@ -25,14 +24,14 @@ group :development, :test do
   gem "bundler-audit", require: false
   gem "brakeman", require: false
   gem "rubocop-rails-omakase", require: false
+  gem "dotenv-rails", "~> 3.2"
+
+  gem "rspec", "~> 3.13"
+  gem "rspec-rails", "~> 8.0"
+  gem "factory_bot_rails", "~> 6.5"
+  gem "faker", "~> 3.6"
 end
 
 
 
-gem "rspec", "~> 3.13"
 
-gem "rspec-rails", "~> 8.0"
-
-gem "factory_bot_rails", "~> 6.5"
-
-gem "faker", "~> 3.6"
