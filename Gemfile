@@ -10,7 +10,7 @@ gem "solid_cable"
 gem "bootsnap", require: false
 gem "kamal", require: false
 gem "thruster", require: false
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 gem "sidekiq", "~> 8.1"
 gem "redis", "~> 5.4"
 gem "mail", "~> 2.9"
